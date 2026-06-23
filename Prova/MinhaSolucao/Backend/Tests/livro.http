@@ -1,0 +1,29 @@
+### Popular base de dados
+POST http://localhost:5134/api/livro/popular
+
+### Cadastrar livro
+POST http://localhost:5134/api/livro/cadastrar
+Content-Type: application/json
+
+{
+    "nome" : "Simples",
+    "autor" : "Diogo Deconto"
+}
+
+### Listar livros
+GET http://localhost:5134/api/livro/listar
+
+### Buscar Livro
+GET http://localhost:5134/api/livro/buscar/Orientação a Objetos
+
+### Emprestar Livro
+PUT http://localhost:5134/api/livro/emprestar/2
+
+### Devolver Livro
+PUT http://localhost:5134/api/livro/devolver/2
+
+### Livros disponíveis
+GET http://localhost:5134/api/livro/disponiveis
+
+### Livros emprestados
+GET http://localhost:5134/api/livro/emprestados
